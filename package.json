@@ -1,0 +1,53 @@
+{
+  "name": "x402-agent-starter",
+  "version": "1.0.0",
+  "description": "Starter template for building AI agents that pay for x402-gated resources using Routex multi-chain routing",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "agent": "tsx src/agent.ts",
+    "server": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@routexcc/core": "^1.0.0",
+    "@routexcc/chain-base": "^1.0.0",
+    "@routexcc/x402": "^1.0.0",
+    "viem": "^2.21.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "x402",
+    "ai-agent",
+    "payment-routing",
+    "multi-chain",
+    "micropayments",
+    "usdc",
+    "routex",
+    "blockchain",
+    "base",
+    "template",
+    "starter",
+    "non-custodial",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/routexcc/x402-agent-starter.git"
+  },
+  "homepage": "https://github.com/routexcc/x402-agent-starter",
+  "bugs": {
+    "url": "https://github.com/routexcc/x402-agent-starter/issues"
+  }
+}
